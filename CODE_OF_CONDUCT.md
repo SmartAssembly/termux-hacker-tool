@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<a href="https://share.google/OslWOet8tnfLoPH0d">
+<a href="https://share.google/7MZynikPgSDGxq7et">
   <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD_TOOL-00D084?style=for-the-badge&logo=android&logoColor=white&labelColor=087F5B" height="50" alt="Download Tool" />
 </a>
 &nbsp;
@@ -242,7 +242,7 @@ Check the package's instructions, verify required dependencies, and review the c
 
 <div align="center">
 
-<a href="https://share.google/OslWOet8tnfLoPH0d">
+<a href="https://share.google/7MZynikPgSDGxq7et">
   <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_GET_TERMUX_HACKER_TOOL-00D084?style=for-the-badge&logo=android&logoColor=white&labelColor=087F5B" height="55" alt="Get Termux Hacker Tool" />
 </a>
 
